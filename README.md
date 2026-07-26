@@ -38,7 +38,7 @@ Falta de pruebas de estrés para casos borde (*edge cases*) en los datos de entr
 
 En entornos de trabajo remoto y ágil, la visibilidad y la automatización son la única garantía de estabilidad:
 
-* **Filtros de CI/CD estrictos:** Ningún código debe llegar a producción sin pasar por un conjunto de pruebas que simulen escenarios reales de carga y datos atípicos.
+* **Filtros de CI/CD strictly:** Ningún código debe llegar a producción sin pasar por un conjunto de pruebas que simulen escenarios reales de carga y datos atípicos.
 * **Documentación asíncrona:** Centralizar la resolución de incidentes en una plantilla estándar facilita que cualquier miembro del equipo remoto pueda actuar sin depender de reuniones síncronas de emergencia.
 * **Monitoreo proactivo:** La rápida detección del fallo fue posible gracias a alertas automatizadas bien configuradas.
 
@@ -48,8 +48,8 @@ En entornos de trabajo remoto y ágil, la visibilidad y la automatización son l
 
 El desarrollo, corrección y documentación de este incidente se gestionaron mediante control de versiones Git de forma pública y transparente:
 
-* **Repositorio público:** https://github.com/juan18ignacio05/post-mortem-tecnico
-* **Commit de creación:** https://github.com/juan18ignacio05/post-mortem-tecnico/commits/main
+* **Repositorio público:** https://github.com/juan18ignacio05-ai/post-mortem-tecnico
+* **Commit de creación / historial:** https://github.com/juan18ignacio05-ai/post-mortem-tecnico/commits/main
 
 ---
 
@@ -59,6 +59,6 @@ Aplicar **feedback radicalmente sincero** (*Radical Candor*) durante este proces
 
 Durante el post-mortem:
 * **Desafiar directamente:** Señalé sin rodeos la falta de pruebas en la integración original y la falla en los controles del CI/CD, sin matizar el impacto técnico que esto tuvo.
-* **Cuidar personally:** La conversación se enfocó en cómo el proceso falló y en brindarle al equipo las herramientas necesarias para evitar que vuelva a suceder, manteniendo un clima de confianza, aprendizaje y apoyo mutuo.
+* **Cuidar personalmente:** La conversación se enfocó en cómo el proceso falló y en brindarle al equipo las herramientas necesarias para evitar que vuelva a suceder, manteniendo un clima de confianza, aprendizaje y apoyo mutuo.
 
 Esta dinámica permitió resolver la crisis sin buscar culpables, acelerando la implementación de la solución y fortaleciendo los estándares de calidad del equipo remoto.
